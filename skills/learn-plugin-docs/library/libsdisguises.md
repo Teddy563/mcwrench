@@ -2,7 +2,7 @@
 name: libraryaddict/LibsDisguises
 slug: libsdisguises
 source_url: https://raw.githubusercontent.com/libraryaddict/LibsDisguises/HEAD/README.md
-fetched_at: 2026-06-07T21:37:08.018Z
+fetched_at: 2026-12-07T14:45:49.365Z
 adapter: github-readme
 ---
 # libraryaddict/LibsDisguises — condensed reference
