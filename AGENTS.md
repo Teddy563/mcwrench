@@ -31,6 +31,7 @@ by description. **Antigravity** also exposes the `.agents/workflows/` files as s
 | `pterodactyl-ops` | Pterodactyl/Pelican panel: RCON, Xmx/AlwaysPreTouch OOM, non-atomic backups, client API. |
 | `skript-author` | Write/debug Skript; fetch live syntax from Skript Hub. |
 | `learn-plugin-docs` | Fetch + condense ANY plugin's docs; 64 popular plugins pre-loaded in `library/`; `--pin` stores permanently. |
+| `learn-minecraft-ops` | Turn session friction into a verified lessons file; dedupe, link, no secrets. |
 
 **Server profile:** run `node skills/audit-config/scripts/scan-server-tree.mjs <root> --write-profile`
 to write `skills/_cache/server-profile.json` (software, version, host, RAM, gamemode, proxy,

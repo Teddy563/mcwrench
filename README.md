@@ -47,6 +47,7 @@ Velocity `3.5.0-SNAPSHOT`. Knowledge files are dated and cite sources.
 | `pterodactyl-ops` | Pterodactyl, Pelican, "the panel", RCON on a panel, container OOM | RCON allocation, the Xmx/OOM footgun, backups, the client API. |
 | `skript-author` | Skript, `.sk`, "my script doesn't work", `/sk reload` | Event→effect model, reload-safety, live Skript Hub syntax. |
 | `learn-plugin-docs` | "how do I configure X", any unfamiliar plugin | Fetches + condenses real docs; **64 popular plugins pre-loaded** in `library/`; `--pin` keeps any permanently. |
+| `learn-minecraft-ops` | "note what you struggled with", end of a live-ops session | Turns session friction into a verified lessons file (symptom, cause, exact fix, evidence); dedupes and links it. |
 
 The **docs-learner** routes to the cheapest channel per host (Modrinth & Hangar REST APIs, the
 GitBook `.md` trick + `llms.txt`, raw GitHub READMEs) and caches results under `skills/_cache/`

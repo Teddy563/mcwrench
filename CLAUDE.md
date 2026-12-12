@@ -26,6 +26,7 @@ on Paper, Purpur, Folia, Vanilla, Velocity, and Pterodactyl/Pelican.
 | `pterodactyl-ops` | Pterodactyl/Pelican panel: RCON (secondary allocation), Xmx/AlwaysPreTouch OOM, non-atomic backups, client API. |
 | `skript-author` | Write/debug Skript; fetch live syntax from the Skript Hub API. |
 | `learn-plugin-docs` | Fetch + condense ANY plugin's docs on demand; 64 popular plugins pre-loaded in `library/`; `--pin` stores permanently. |
+| `learn-minecraft-ops` | Turn session friction into a verified lessons file; dedupe, link, no secrets. |
 
 **Server profile:** `audit-config`'s `scan-server-tree.mjs --write-profile` writes
 `skills/_cache/server-profile.json` (software, version, host, RAM, gamemode, proxy, online-mode,

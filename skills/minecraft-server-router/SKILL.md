@@ -54,6 +54,7 @@ the user's actual version before giving version-specific advice.
    | Bootstrap a greenfield Paper/Velocity server | `new-server-bootstrap` |
    | Pterodactyl/Pelican panel ops (RCON, OOM, backups) | `pterodactyl-ops` |
    | Understand or configure a specific plugin you're unsure about | `learn-plugin-docs` |
+   | Capture what this session struggled with so the next one skips it | `learn-minecraft-ops` |
 
 4. **When you lack confident, current knowledge about a specific plugin's config keys,
    permissions, or commands → invoke `learn-plugin-docs` first**, then answer from the
