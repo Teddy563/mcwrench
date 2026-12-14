@@ -2,7 +2,7 @@
 name: IntellectualSites/PlotSquared
 slug: plotsquared
 source_url: https://raw.githubusercontent.com/IntellectualSites/PlotSquared/HEAD/README.md
-fetched_at: 2026-06-07T21:24:59.509Z
+fetched_at: 2026-12-14T20:28:50.198Z
 adapter: github-readme
 ---
 # IntellectualSites/PlotSquared — condensed reference
